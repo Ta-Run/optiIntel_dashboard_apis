@@ -1,0 +1,23 @@
+# Environment — copy from .env.example, never commit secrets
+.env
+.env.local
+.env.*.local
+
+# Dependencies & build
+node_modules/
+dist/
+coverage/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Prisma
+prisma/*.db
+
+# OS
+.DS_Store

@@ -1,0 +1,19 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.ErrorCodes = void 0;
+exports.ErrorCodes = {
+    VALIDATION_ERROR: 'VALIDATION_ERROR',
+    NOT_FOUND: 'NOT_FOUND',
+    UNAUTHORIZED: 'UNAUTHORIZED',
+    FORBIDDEN: 'FORBIDDEN',
+    CONFLICT: 'CONFLICT',
+    RATE_LIMIT_EXCEEDED: 'RATE_LIMIT_EXCEEDED',
+    INTERNAL_ERROR: 'INTERNAL_ERROR',
+    FILE_NOT_FOUND: 'FILE_NOT_FOUND',
+    FILE_TOO_LARGE: 'FILE_TOO_LARGE',
+    UNSUPPORTED_FORMAT: 'UNSUPPORTED_FORMAT',
+    DUPLICATE_FILE: 'DUPLICATE_FILE',
+    INCIDENT_NOT_FOUND: 'INCIDENT_NOT_FOUND',
+    DLQ_NOT_FOUND: 'DLQ_NOT_FOUND',
+};
+//# sourceMappingURL=error-codes.js.map
